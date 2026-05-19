@@ -36,3 +36,22 @@ button{
 li{
   margin-top: 10px;
 }
+.subtitulo{
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+}
+img{
+  display: block;
+  margin: auto;
+}
+button:hover{
+  background: #333;
+}
+input{
+  border-radius: 8px;
+}
+
+button{
+  border-radius: 8px;
+}
